@@ -1,4 +1,4 @@
-﻿# Sevkiyat Planlayıcı — demo
+# Sevkiyat Planlayıcı — demo
 
 Sipariş satırlarından tahmini palet sayısı, araç planı (tır / kamyon / konteyner kombinasyonu), 3B yükleme görünümü, sevkiyat birleştirme, rapor ve filo maliyeti.
 
@@ -6,6 +6,8 @@ Sipariş satırlarından tahmini palet sayısı, araç planı (tır / kamyon / k
 
 ## Fotoğraf kaynakları (Wikimedia Commons, CC BY-SA 4.0, olduğu gibi kullanılmıştır)
 - Tır: "Scania R-Sattelzug im Hafen von Bremen (2024)" — JoachimKohler-HB
-- Konteyner taşıyıcı: "Reefer on container chassis" — TrainLearnGrow
+- Konteyner taşıyıcı: "Volvo FH Modell 2008 20ft-Containersattelzug" — ONordsieck (CC BY-SA 3.0 de)
 - Kamyon: "Mercedes-Benz Atego 818 von CharterWay (2023)" — JoachimKohler-HB
 - Kamyonet: "2022 Renault Master LWB front" — LuvsMG481
+
+Not: Fotoğraflar arka planı silinip üzerlerine OPLOG görselleri yerleştirilerek düzenlenmiştir (CC BY-SA kapsamında türev eser).
